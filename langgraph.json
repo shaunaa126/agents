@@ -1,0 +1,10 @@
+{
+  "python_version": "3.12",
+  "dockerfile_lines": [],
+  "dependencies": ["."],
+  "graphs": {
+    "mcp_agent": "./app/mcp_agent/agent.py:graph"
+  },
+  "env": ".env",
+  "image_distro": "wolfi"
+}
